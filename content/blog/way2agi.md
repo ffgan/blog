@@ -1,4 +1,11 @@
-+++ title = "无趣的幻想" date = 2026-12-06 description = "深夜的幻想" [taxonomies] tags = ["notes"] categories = ["Notes"] +++
++++ 
+title = "无趣的幻想" 
+date = 2026-12-06 
+description = "深夜的幻想" 
+[taxonomies] 
+tags = ["notes"] 
+categories = ["Notes"] 
++++
 
 
 数据中心的RSI出不来AGI，参与进现实世界的实践才是通往真智能的道路。
