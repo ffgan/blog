@@ -202,7 +202,7 @@ show_taxonomies_tail = false
 show_theme_toggle = true
 show_toc = true
 unfold_toc = false
-show_word_count = false
+show_word_count = true
 
 # [Cela hint] Cela will use this for search page title (default is "Search" if not set)
 search_title = "搜索"
