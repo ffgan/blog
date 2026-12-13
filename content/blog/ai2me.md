@@ -1,5 +1,5 @@
 +++ 
-title = "AI对我冲击" 
+title = "AI对我的冲击" 
 date = 2026-12-14 
 description = "AI对一个普通程序员的冲击" 
 [taxonomies] 
